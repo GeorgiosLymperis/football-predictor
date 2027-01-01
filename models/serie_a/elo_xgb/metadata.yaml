@@ -1,9 +1,9 @@
 model_name: xgb_serie_a
 version: '1'
-run_id: 2a7b1f4acd22470bbc89779e34baefda
+run_id: 33fd479ab8fa42ad88b5a1ee26ba01ea
 rps: 0.19759615050281037
 baseline_rps: 0.23190511537241096
 market_rps: 0.19010013143351226
 market_n_matches: 760
-promoted_at: '2026-11-01T12:33:14.771602+00:00'
-git_sha: 8e6a4c41ed241a4c5669d9f11061eee2fc586725
+promoted_at: '2027-01-01T14:42:36.404844+00:00'
+git_sha: 1c75e3c0a1c22ce3c26b4dd2997e9a9fe72ef532

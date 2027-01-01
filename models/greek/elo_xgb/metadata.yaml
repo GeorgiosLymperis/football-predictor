@@ -1,9 +1,9 @@
 model_name: xgb_greek
 version: '1'
-run_id: 16d8a55daa86423884104080fb4d2e10
+run_id: 09b91f66617e43ab9d1f1d6b9cb890bb
 rps: 0.19858255133766636
 baseline_rps: 0.23637938033460965
 market_rps: 0.19394748799758
 market_n_matches: 469
-promoted_at: '2026-11-01T12:11:54.453618+00:00'
-git_sha: 8e6a4c41ed241a4c5669d9f11061eee2fc586725
+promoted_at: '2027-01-01T14:06:03.264841+00:00'
+git_sha: 1c75e3c0a1c22ce3c26b4dd2997e9a9fe72ef532

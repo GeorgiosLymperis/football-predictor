@@ -1,9 +1,9 @@
 model_name: xgb_bundesliga
 version: '1'
-run_id: befb3267e5f946d2978711c18b3bbb8d
+run_id: bb09b74326624bc2893797fe9d44eb6b
 rps: 0.2050148086310348
 baseline_rps: 0.23461119826215615
 market_rps: 0.19634765566157153
 market_n_matches: 612
-promoted_at: '2026-11-01T12:28:07.885743+00:00'
-git_sha: 8e6a4c41ed241a4c5669d9f11061eee2fc586725
+promoted_at: '2027-01-01T14:33:59.696980+00:00'
+git_sha: 1c75e3c0a1c22ce3c26b4dd2997e9a9fe72ef532

@@ -1,9 +1,9 @@
 model_name: logistic_ligue_1
 version: '1'
-run_id: 23bc0ffa59f34b1db3372ec3864bee0d
-rps: 0.20608122623114508
+run_id: 0042f94f14ce47fea5a927cc452a931e
+rps: 0.2060871345291415
 baseline_rps: 0.23221839713357453
 market_rps: 0.20107727537390863
 market_n_matches: 612
-promoted_at: '2026-11-01T12:39:22.125570+00:00'
-git_sha: 8e6a4c41ed241a4c5669d9f11061eee2fc586725
+promoted_at: '2027-01-01T14:54:35.889987+00:00'
+git_sha: 1c75e3c0a1c22ce3c26b4dd2997e9a9fe72ef532

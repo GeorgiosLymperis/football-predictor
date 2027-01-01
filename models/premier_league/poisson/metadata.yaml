@@ -1,9 +1,9 @@
 model_name: poisson_premier_league
 version: '1'
-run_id: cc53e1d81c8643d782df14c7fc1a1218
-rps: 0.2127365152198504
+run_id: 8993a3b86e374ce980ad5dcb617acb75
+rps: 0.2128095534182695
 baseline_rps: 0.23171236118177646
 market_rps: 0.20133231245714045
 market_n_matches: 760
-promoted_at: '2026-11-01T12:14:29.603436+00:00'
-git_sha: 8e6a4c41ed241a4c5669d9f11061eee2fc586725
+promoted_at: '2027-01-01T14:10:18.682004+00:00'
+git_sha: 1c75e3c0a1c22ce3c26b4dd2997e9a9fe72ef532

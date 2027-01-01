@@ -1,9 +1,9 @@
 model_name: poisson_greek
 version: '1'
-run_id: 26ddd59fa3364633b85fedd4bf85399e
-rps: 0.19916882333771377
+run_id: 813224aea9bc4abbbc89de5c79298798
+rps: 0.1992505648296756
 baseline_rps: 0.23659882685340788
 market_rps: 0.19394748799758
 market_n_matches: 469
-promoted_at: '2026-11-01T12:10:45.802429+00:00'
-git_sha: 8e6a4c41ed241a4c5669d9f11061eee2fc586725
+promoted_at: '2027-01-01T14:04:23.436819+00:00'
+git_sha: 1c75e3c0a1c22ce3c26b4dd2997e9a9fe72ef532

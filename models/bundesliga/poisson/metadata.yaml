@@ -1,9 +1,9 @@
 model_name: poisson_bundesliga
 version: '1'
-run_id: 2e5c3b2acf39415ca3e474cf6d051a6e
-rps: 0.2073418489442714
+run_id: d3450ebc0f504a4dbbc22d5990cd8ac7
+rps: 0.2072815784705898
 baseline_rps: 0.23468275939036956
 market_rps: 0.19634765566157153
 market_n_matches: 612
-promoted_at: '2026-11-01T12:26:35.215812+00:00'
-git_sha: 8e6a4c41ed241a4c5669d9f11061eee2fc586725
+promoted_at: '2027-01-01T14:31:43.003899+00:00'
+git_sha: 1c75e3c0a1c22ce3c26b4dd2997e9a9fe72ef532

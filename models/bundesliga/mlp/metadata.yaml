@@ -1,9 +1,9 @@
 model_name: mlp_bundesliga
 version: '1'
-run_id: fadfc5e3f52d4e9e8557df6fe0d17f7a
-rps: 0.2059468167647579
+run_id: e063d41c54f34d63845d2264c2e104eb
+rps: 0.20594681676475793
 baseline_rps: 0.23461119826215615
 market_rps: 0.19634765566157153
 market_n_matches: 612
-promoted_at: '2026-11-01T12:30:04.188085+00:00'
-git_sha: 8e6a4c41ed241a4c5669d9f11061eee2fc586725
+promoted_at: '2027-01-01T14:37:36.355124+00:00'
+git_sha: 1c75e3c0a1c22ce3c26b4dd2997e9a9fe72ef532
